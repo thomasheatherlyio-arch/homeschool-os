@@ -46,4 +46,5 @@ quadrant: "[[mind-mastery]]"
 | Khan Constitution 101 — Fourteenth Amendment unit test | pending | 2026-11-16 | [[2026-11-16-constitution-101-fourteenth-amendment-unit-test]] (12/12) |
 | Khan Constitution 101 — Elections and Voting Rights Quiz 1 | pending | 2026-11-17 | [[2026-11-17-constitution-101-elections-voting-rights-quiz-1]] (6/6) |
 | Khan Constitution 101 — Elections and Voting Rights unit test | pending | 2026-11-18 | [[2026-11-18-constitution-101-elections-voting-rights-unit-test]] (13/13) |
+| Khan US history — Worlds collide (1491–1607) unit test | pending | 2026-12-18 | [[2026-12-18-us-history-worlds-collide-unit-test]] (10/10) |
 

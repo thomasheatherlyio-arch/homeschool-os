@@ -3,7 +3,7 @@ type: status-tracker
 priority: P1
 status: active
 date: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-20
 quadrant: "[[systems-self-command]]"
 ---
 # Status tracker
@@ -12,7 +12,7 @@ Living picture of Shiloh's courses, projects, and workstreams. COLT updates this
 
 Visual dashboard: [[command-center]] (`maps/shiloh-command-center.html`) · Khan plan: [[khan-priority-plan]] · Board (when present): `55-progress/project-priority-board.md` · P1: [[hs-readiness]]
 
-**Last refresh:** 2026-11-24. Friday snapshot goes to `55-progress/status-history/`.
+**Last refresh:** 2026-12-20 (Khan rows from the backfilled 2026-12-18 Friday sync; all pending Dad's verification). Friday snapshot goes to `55-progress/status-history/`.
 
 ## Current
 
@@ -20,15 +20,15 @@ Visual dashboard: [[command-center]] (`maps/shiloh-command-center.html`) · Khan
 |---|---|---|---|---|---|---|---|---|
 | 6th grade math (TX TEKS) | in-progress | 70% (challenge 73%) | 2026-11-22 | Keep-warm as needed; weakest unit Algebraic representations 13% | Shiloh | 0 | 0 | [[khan-grade-6-math-tx]] |
 | 7th grade math (TX TEKS) | in-progress | 78% | 2026-11-22 | Keep-warm 2×20 min; Geometric equations 70% | Shiloh | 0 | 0 | [[khan-grade-7-math-tx]] |
-| 8th grade math (TX TEKS) | in-progress | 55% | 2026-11-22 | Keep-warm units 1, 7, 8, 10 (unit 1 is "Up next") | Shiloh | 0 | 0 | [[khan-grade-8-math-tx]] |
-| Constitution 101 | in-progress | 90% | 2026-11-22 | Show Dad the 3 pending unit tests/quiz | Shiloh + Thomas | 3 | 0 | [[khan-constitution-101]] |
-| MS biology | in-progress | 19% | 2026-11-22 | Cells and organisms (13%) toward ≥80% or a unit test | Shiloh | 0 | 0 | [[khan-ms-biology]] |
-| MS Earth and space science | in-progress | 26% | 2026-11-22 | After nearer science units; Weather and climate 50% | Shiloh | 0 | 0 | [[khan-ms-earth-space]] |
-| MS physics | in-progress | 35% | 2026-11-22 | Motion and forces (75%) toward ≥80% or a unit test | Shiloh | 0 | 0 | [[khan-ms-physics]] |
+| 8th grade math (TX TEKS) | in-progress | 55% (2026-12-18 sync) | 2026-12-18 | Keep-warm units 1, 7, 8, 10; Measurement of 3D figures Quiz 2 was 0/5 (2026-12-17, pending) | Shiloh | 1 | 0 | [[khan-grade-8-math-tx]] |
+| Constitution 101 | in-progress | 90% (2026-12-18 sync) | 2026-12-18 | Show Dad the 3 pending unit tests/quiz | Shiloh + Thomas | 3 | 0 | [[khan-constitution-101]] |
+| MS biology | in-progress | 19% (2026-12-18 sync) | 2026-12-18 | Cells and organisms (13%) toward ≥80% or a unit test | Shiloh | 0 | 0 | [[khan-ms-biology]] |
+| MS Earth and space science | in-progress | 26% (2026-12-18 sync) | 2026-12-18 | After nearer science units; Weather and climate 50% | Shiloh | 0 | 0 | [[khan-ms-earth-space]] |
+| MS physics | in-progress | 35% (2026-12-18 sync; Motion and forces 75%) | 2026-12-18 | Motion and forces (75%) toward ≥80% or a unit test | Shiloh | 0 | 0 | [[khan-ms-physics]] |
 | 6th grade reading, grammar, and vocab | deferred | no mastery (93 skills unfamiliar) | 2026-11-23 | Hold — Shiloh asked not to go below 7th grade; confirm at Friday review | Shiloh | 0 | 0 | [[khan-grade-6-ela]] |
-| 7th grade ELA | log-only | — (22 min in activity log; no mastery) | 2026-11-23 | This week: 4 × 25 min (requested 2026-11-23; confirm Friday). Test out of easy units with unit tests | Shiloh | 0 | 0 | [[khan-grade-7-reading]] |
-| 8th grade ELA | log-only | — (194 min in activity log; no mastery) | 2026-11-23 | After 7th ELA (6th is deferred) | Shiloh | 0 | 0 | [[khan-grade-8-ela]] |
-| The Civ | active | units done 0; interest 3.5; priority 6.0 | 2026-11-22 | Start Unit 0 after the ELA week is rolling; 3 Khan civics items pending | Shiloh | 3 | 0 | [[civ-course]] |
+| 7th grade ELA | in-progress | 30% (2026-12-18 sync; 27% on 2026-11-27) | 2026-12-18 | 4 × 25 min; test out of easy units with unit tests. Shiloh asked 2026-12-03 to do only 8th grade ELA (waiting on Dad) | Shiloh | 3 | 0 | [[khan-grade-7-reading]] |
+| 8th grade ELA | in-progress | 34% (2026-12-18 sync; 30% on 2026-12-04, first read) | 2026-12-18 | 4 × 25 min; show Dad the 3 pending unit tests | Shiloh | 3 | 0 | [[khan-grade-8-ela]] |
+| The Civ | active | units done 0; interest 3.5; priority 6.0 | 2026-11-22 | Start Unit 0 after the ELA week is rolling; 3 Khan civics items + US history unit test (2026-12-18) pending | Shiloh | 4 | 0 | [[civ-course]] |
 | The Kitchen | not-started in the vault; Drive workbook in progress | 0 vault units. Drive (per [[project-priority-board]], 2026-11-23): Weeks 1–2 largely filled; Week 3 sourcing table blank; recipe test written; Weeks 4–6, videos, and final reflection blank | 2026-11-23 | Fill the Week 3 Session 1 sourcing plan for three menu ingredients in the Drive workbook | Shiloh | 0 | 0 | [[kitchen-course]] |
 | The Gym | not-started | 0 units | — | Pick as a next HQ course when the week's missions allow | Shiloh | 0 | 0 | [[gym-course]] |
 | The Panel | not-started | 0 units | — | Pick as a next HQ course when the week's missions allow | Shiloh | 0 | 0 | [[panel-course]] |
@@ -42,6 +42,7 @@ Visual dashboard: [[command-center]] (`maps/shiloh-command-center.html`) · Khan
 | System setup (PC / vault) | in-progress | PC setup, first COLT chat, and [[basketball]] Knight seat are done | 2026-11-24 | Remaining [[NOW]] missions this week: 3 daily notes, and pick the next course | Shiloh + Thomas | 0 | 0 | [[START-HERE]] |
 | Khan priority plan | active | minutes approved 2026-11-22; ELA order change requested 2026-11-23 | 2026-11-23 | Run this week: 7th grade reading 4×25 (pending Friday confirm), science 3×25, math 2×20 | Shiloh | 0 | 0 | [[khan-priority-plan]] |
 | Readiness Examiner | draft-pending-approval | no sittings; 9 draft banks filled (111 items) | 2026-11-22 | Waiting on Dad ([[20261122-readiness-examiner]]); first proposed sit Mon 2026-11-30 | Thomas + Shiloh | 0 | 0 | [[readiness-matrix]] |
+| US history (Khan) | in-progress | 16% (2026-12-18 sync; Worlds collide (1491–1607) 100%) | 2026-12-18 | Show Dad the 10/10 unit test (pending) | Shiloh | 1 | 0 | [[khan-us-history]] |
 | The Hoops | draft-pending-approval | 10-week AAU prep drafted; no training-log entries in the vault | 2026-11-23 | Waiting on Dad ([[20261123-hoops-course]]); practice with Jahari can continue either way | Shiloh + Thomas | 0 | 0 | [[hoops-course]] |
 | Homeschool OS venture | draft | notes, playbooks, and Phase 1 kickoff filed; starts only after approval | 2026-11-24 | Waiting on Dad ([[20261124-venture-shiloh-hq-product]]) | Shiloh + Thomas | 0 | 0 | [[shiloh-hq-venture-dashboard]] |
 | HQ Dashboard (v2) | approved, not built | design, mockup, and [[co-build-guide]] in `70-dashboard/` (YAML on [[20261124-learning-dashboard]] already reads approved; this session did not change `decision:`) | 2026-11-24 | Shiloh co-builds the local app with Dad / DaD; nothing installed from this cleanup | Thomas + Shiloh | 0 | 0 | [[dashboard-product-spec]] |
@@ -76,5 +77,6 @@ Append-only. One new row per change (skill `status-update`). Do not edit old row
 | 2026-11-24 | Homeschool OS venture | Draft notes, playbooks, and Phase 1 kickoff filed; proposal left pending | [[20261124-venture-shiloh-hq-product]] |
 | 2026-11-24 | HQ Dashboard (v2) | Design and mockup in `70-dashboard/`; YAML on the proposal already reads approved (set before this cleanup; decision field not edited here) | [[20261124-learning-dashboard]] |
 | 2026-11-24 | Vault hygiene | Applied lint UTF-8, hub updates, trailing-hyphen renames, and [[house-rules]] | [[house-rules]] |
+| 2026-12-20 | Khan syncs | Backfilled missed Friday syncs 2026-11-27, 2026-12-04, 2026-12-11, 2026-12-18 (PC offline); 8 new pending evidence notes; added US history row. All pending Dad. | [[khan-dashboard]] |
 
 Weekly snapshots: `55-progress/status-history/` (this week's: [[2026-11-22-status]]).

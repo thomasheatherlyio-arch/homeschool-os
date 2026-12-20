@@ -2,7 +2,7 @@
 type: khan-course
 status: in-progress
 date: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-20
 quadrant: "[[mind-mastery]]"
 khan_url: "https://www.khanacademy.org/science/ms-physics"
 doc03_subject: "Science (standard practice)"
@@ -17,6 +17,8 @@ doc03_subject: "Science (standard practice)"
 
 **Course mastery (2026-11-22 sync):** 35%; 6 units in the course.
 **Skills (mastered / proficient / familiar / attempted):** 4 mastered / 4 proficient / 4 familiar / 0 attempted (no "of N" total was shown).
+
+**Later syncs (backfilled 2026-12-20; pending Dad's verification):** 35% (2026-11-27; Motion and forces 75%); 35% (2026-12-18; Motion and forces 75%).
 
 ## Units
 | Unit | Mastery % | Date | Unit test score |
@@ -35,5 +37,5 @@ Units not listed above were not among the unit scores captured from the site thi
 - (none yet)
 
 ## Last synced
-- Date: 2026-11-22
-- Snapshot: [[2026-11-22-khan-snapshot]]
+- Date: 2026-12-18 (backfilled 2026-12-20; also seen 2026-11-27: [[2026-11-27-khan-snapshot]])
+- Snapshot: [[2026-12-18-khan-snapshot]]

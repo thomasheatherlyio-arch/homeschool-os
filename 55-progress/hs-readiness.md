@@ -22,12 +22,12 @@ Status key: ⚪ not started · 🟡 in progress · 🟢 met (Thomas verified) ·
 
 | Subject | TX req. | "Complete" means (Doc 03) | Baseline (09a level, date) | Now | Target | Evidence ✔ verified / ⏳ pending | Status |
 |---|---|---|---|---|---|---|---|
-| Reading | Yes | Grade-appropriate comprehension, sustained through a full book/unit | — | — | L3 (proposed) | 0 / 0 | ⚪ |
-| Spelling & Grammar | Yes | Correct usage in independent writing | — | — | L3 (proposed) | 0 / 0 | ⚪ |
-| Mathematics | Yes | Pre-algebra / Algebra-I readiness solid | — | — | L3 (proposed) | 0 / 0 | ⚪ |
+| Reading | Yes | Grade-appropriate comprehension, sustained through a full book/unit | — | — | L3 (proposed) | 0 / 2 | ⚪ |
+| Spelling & Grammar | Yes | Correct usage in independent writing | — | — | L3 (proposed) | 0 / 4 | ⚪ |
+| Mathematics | Yes | Pre-algebra / Algebra-I readiness solid | — | — | L3 (proposed) | 0 / 1 | ⚪ |
 | Good Citizenship | Yes | Basic civics + lived practice | — | — | met/not met | 0 / 3 | ⚪ |
 | Science | std. | Core middle-school concepts, tied to interests | queued | — | L3 (proposed) | 0 / 0 | ⚪ |
-| History / Social Studies | std. | Basic world/US history literacy | queued | — | L3 (proposed) | 0 / 0 | ⚪ |
+| History / Social Studies | std. | Basic world/US history literacy | queued | — | L3 (proposed) | 0 / 1 | ⚪ |
 | Health & PE | std. | Ongoing; training log + Jahari sign-off | n/a | — | met/not met | 0 / 0 | ⚪ |
 | Executive function | core | A full multi-week project with **no missed deadlines** | n/a | — | met/not met | 0 / 0 | ⚪ |
 

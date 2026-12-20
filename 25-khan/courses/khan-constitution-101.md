@@ -2,7 +2,7 @@
 type: khan-course
 status: in-progress
 date: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-20
 quadrant: "[[mind-mastery]]"
 khan_url: "https://www.khanacademy.org/humanities/constitution-101"
 doc03_subject: "Good Citizenship (Texas-required); History / Social Studies"
@@ -17,6 +17,8 @@ doc03_subject: "Good Citizenship (Texas-required); History / Social Studies"
 
 **Course mastery (2026-11-22 sync):** 90%; 10 units in the course.
 **Skills (mastered / proficient / familiar / attempted):** 64 mastered / 41 proficient / 10 familiar / 1 attempted, of 116.
+
+**Later syncs (backfilled 2026-12-20; pending Dad's verification):** 90% (2026-12-04); 90% (2026-12-18).
 
 ## Units
 | Unit | Mastery % | Date | Unit test score |
@@ -40,5 +42,5 @@ Activity log (approx., 2025-03-26 through 2026-11-18): **Constitution 101 416 mi
 - (none yet)
 
 ## Last synced
-- Date: 2026-11-22
-- Snapshot: [[2026-11-22-khan-snapshot]]
+- Date: 2026-12-18 (backfilled 2026-12-20; also seen 2026-12-04: [[2026-12-04-khan-snapshot]])
+- Snapshot: [[2026-12-18-khan-snapshot]]
