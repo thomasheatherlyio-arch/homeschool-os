@@ -17,6 +17,8 @@ Registered by: Shiloh (created the bot) · Registered & synced: 2026-12-20 by CO
 
 **Course note:** Registering the bot is not a course. Any formal GEO Game course or credit would need a proposal in `proposals/` with Dad's `decision:` in YAML. None has been filed.
 
+**Collaborative whiteboard:** [Belterra Art Garden & Scavenger Hunt — Concept Board](https://miro.com/app/board/uXjVEAg8l_Q=/) (Miro, built 2026-12-20; 6 frames covering Concept Brief, Real-Estate/Zoning/HOA Flow, Webapp & Scavenger Hunt Loop, Ecosystem Mind Map, Local Sponsor Business Model, and Phased Roadmap). Full project and board handed off to GEO Game on 2026-12-20 at Headmaster's request.
+
 ## Starting seed prompt
 Paste this into GEO Game's instructions:
 
