@@ -17,6 +17,7 @@ Part of [[01-holistic-quadrants-the-circle|the Circle]] · back to [[HOME]]
 
 ## Mentors
 - [[venture-craft-seat]]
+- Mentor library (by [[neckflicks|NeckFlicks]]): [[mentors-forge]] · [[mentors-venture]] · [[mentors-content-digital-products]] · [[mentors-careers-and-trades]]
 
 ## Evidence and journal entries
 Notes in `50-evidence/` and `40-journal/` that set `quadrant: "[[venture-craft]]"` show up as links here

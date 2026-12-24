@@ -19,6 +19,7 @@ Part of [[01-holistic-quadrants-the-circle|the Circle]] · back to [[HOME]]
 
 ## Mentors
 - [[mind-mastery-seat]]
+- Mentor library (by [[neckflicks|NeckFlicks]]): [[mentors-panel]] · [[mentors-math]] · [[mentors-civ]] · [[mentors-moocs-college-certificates]]
 
 ## Evidence and journal entries
 Notes in `50-evidence/` and `40-journal/` that set `quadrant: "[[mind-mastery]]"` show up as links here

@@ -14,6 +14,7 @@ Part of [[01-holistic-quadrants-the-circle|the Circle]] · back to [[HOME]]
 ## Mentors
 - [[jahari]]
 - [[basketball]] (Hoops mentor)
+- Mentor library (by [[neckflicks|NeckFlicks]]): [[mentors-kitchen]] · [[mentors-gym]] · [[mentors-basketball-training]] · [[mentors-body-work-flat-feet]]
 
 ## Evidence and journal entries
 Notes in `50-evidence/` and `40-journal/` that set `quadrant: "[[body-discipline]]"` show up as links here

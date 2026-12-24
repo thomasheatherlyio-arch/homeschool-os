@@ -30,11 +30,12 @@ updated: 2026-12-20
 - `proposals/`: changes waiting for Dad's decision · [[20261122-civ-course]] · [[20261122-khan-academy-connection]] · [[20261122-obsidian-meta-bind]] · [[20261122-khan-priority-plan]] · [[20261122-readiness-examiner]] · [[20261123-hoops-course]] · [[20261124-five-hour-schedule]] · [[20261124-venture-shiloh-hq-product]] · [[20261124-learning-dashboard]] · [[20261124-commonlit-ela]] · lesson cards: `20-courses/<course>/cards/`
 - [[HOME]] — Shiloh's home note; `HQ-map.canvas` is the visual board
 - Circle hubs (`05-circle/`): [[mind-mastery]] · [[body-discipline]] · [[venture-craft]] · [[spirit-character]] · [[systems-self-command]]
+- Mentor library (`05-circle/mentors/`): [[mentor-library-index]] — curated mentor & course rosters by area, maintained by [[neckflicks|NeckFlicks]]
 - `maps/`: visual web pages (Shiloh map, system blueprint, [[command-center]]). See the folder's README.
 - [[START-HERE]] — Shiloh's one-time setup (GitHub Desktop, Obsidian, COLT)
 - [[persona|COLT persona]] · [[learner-profile]] · [[grok-setup|Grok setup]] · [[architecture-review-2026-11-22|architecture review]] (superseded) · [[house-rules]]
 - Knights: [[jahari]] · [[basketball]] · [[mind-mastery-seat]] · [[venture-craft-seat]] · [[spirit-character-seat]] · [[systems-chief-of-staff]]
-- Specialist bots: [[podcast|Podcast]] (executive assistant & podcast producer; registered 2026-12-20) · [[geo-game|GEO Game]] (real-estate & community development expert; registered 2026-12-20)
+- Specialist bots: [[podcast|Podcast]] (executive assistant & podcast producer; registered 2026-12-20) · [[geo-game|GEO Game]] (real-estate & community development expert; registered 2026-12-20) · [[neckflicks|NeckFlicks]] (mentor library curator; registered 2026-12-20)
 
 ## Wiki (agent-built concepts)
 - [[house-rules]] — single writer, handoffs, proposals, vault hygiene
