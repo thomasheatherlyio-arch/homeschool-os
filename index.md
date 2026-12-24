@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-12-20
+updated: 2026-12-23
 ---
 # Index — what's where (COLT keeps this current)
 
@@ -35,7 +35,7 @@ updated: 2026-12-20
 - [[START-HERE]] — Shiloh's one-time setup (GitHub Desktop, Obsidian, COLT)
 - [[persona|COLT persona]] · [[learner-profile]] · [[grok-setup|Grok setup]] · [[architecture-review-2026-11-22|architecture review]] (superseded) · [[house-rules]]
 - Knights: [[jahari]] · [[basketball]] · [[mind-mastery-seat]] · [[venture-craft-seat]] · [[spirit-character-seat]] · [[systems-chief-of-staff]]
-- Specialist bots: [[podcast|Podcast]] (executive assistant & podcast producer; registered 2026-12-20) · [[geo-game|GEO Game]] (real-estate & community development expert; registered 2026-12-20) · [[neckflicks|NeckFlicks]] (mentor library curator; registered 2026-12-20)
+- Specialist bots: [[podcast|Podcast]] (executive assistant & podcast producer; registered 2026-12-20) · [[geo-game|GEO Game]] (real-estate & community development expert; registered 2026-12-20) · [[neckflicks|NeckFlicks]] (mentor library curator; registered 2026-12-20) · [[photoz|Photoz]] (product manager & technical build guide for Family Album; registered 2026-12-23)
 
 ## Wiki (agent-built concepts)
 - [[house-rules]] — single writer, handoffs, proposals, vault hygiene
